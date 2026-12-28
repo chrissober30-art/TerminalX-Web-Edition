@@ -1,3 +1,4 @@
+
 uire("./escapeRegex");
 function pathPatternToRegex(pathPattern) {
     if (!pathPattern || pathPattern === '*' || pathPattern === '/') return /^.*$/;
